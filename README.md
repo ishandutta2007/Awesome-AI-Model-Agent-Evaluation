@@ -142,12 +142,13 @@ A curated list of the best open-source AI model & agent evaluation software, LLM
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The AI model evaluation and LLM observability sector is estimated at ~$3.2B–$3.8B in 2025 and projected to reach ~$5.05B in 2026 (~$2.36B for AI model evaluation platforms and ~$2.69B for LLM observability, growing at ~27%–36% YoY). The market is **moderately fragmented at the innovation/startup layer**—with numerous specialized point-solutions and open-source frameworks—while **rapidly concentrating at the enterprise layer** as cloud hyperscalers and legacy APM incumbents (e.g., Dynatrace's $915M acquisition of Arize AI) consolidate AI evaluation into unified observability suites.
 
-* [Palantir AIP Evaluation & Simulation Tools](https://palantir.com) - Enterprise AI evaluation, simulation, and model governance suite inside Palantir AIP for validating LLM pipelines and agent workflows against operational data.
-
-* [Braintrust](https://braintrust.dev) - End-to-end AI evaluation, prompt playground, and observability platform enabling teams to score model outputs and agent traces, manage golden datasets, and gate CI/CD deployments.
-
-* [LangSmith](https://langchain.com) - Unified DevOps platform for LangChain and custom agents featuring trace debugging, online/offline evaluation datasets, annotation queues, and prompt testing.
-
-* [Arize AX (Arize AI)](https://arize.com) - Enterprise AI observability and LLM evaluation platform providing automated root-cause analysis, drift detection, and guardrail monitoring at scale.
+| Platform | Description | Starting Paid Pricing | Free Tier Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Palantir AIP Evaluation & Simulation Tools](https://palantir.com) | Enterprise AI evaluation, simulation, and model governance suite inside Palantir AIP for validating LLM pipelines and agent workflows against operational data. | Enterprise contracts typically start at $100,000+/year (custom-scoped by data volume and compute capacity). | **Developer Tier (Free forever):** $0/mo, no credit card required; restricted compute, storage, and model execution capacity with hard usage caps for prototyping/evaluation only. | ~$400B–$415B market cap ($4.48B FY2025 revenue) |
+| [LangSmith](https://langchain.com) | Unified DevOps platform for LangChain and custom agents featuring trace debugging, online/offline evaluation datasets, annotation queues, and prompt testing. | **Plus Plan:** $39/seat/month (includes 10,000 base traces/mo and 1 Small Serverless Agent Server; overages ~$2.50/1,000 base traces). | **Developer Plan (Free forever):** $0/mo, max 1 seat, 5,000 base traces/month, personal prototyping only with lower hourly ingestion limits. | $3B valuation (Nov 2026 Series C; ~$16M ARR) |
+| [Arize AX (Arize AI)](https://arize.com) | Enterprise AI observability and LLM evaluation platform providing automated root-cause analysis, drift detection, and guardrail monitoring at scale. | **AX Pro:** $50/month (unlimited seats, 50,000 trace spans/mo, 10 GB ingestion storage/mo, 30-day retention, 25 Signal issues/mo). | **AX Free (Free forever):** $0/mo, unlimited users/evals/experiments, 25,000 trace spans/month, 1 GB ingestion storage/mo, 15-day retention, 10 Signal issues/mo. | $915M acquisition by Dynatrace (Aug 2026; ~$10M–$15M est. ARR) |
+| [Braintrust](https://braintrust.dev) | End-to-end AI evaluation, prompt playground, and observability platform enabling teams to score model outputs and agent traces, manage golden datasets, and gate CI/CD deployments. | **Pro Plan:** $249/month (unlimited users/projects, 5 GB processed data/mo, 50,000 scores/mo, 100 credits/mo, 30-day retention). | **Starter Plan (Free forever):** $0/mo, unlimited users/projects, 1 GB processed data/mo (~1M spans), 10,000 scores/mo, 10 credits/mo, 14-day retention, 1 human-review scorer/project. | $800M valuation (Feb 2026 Series B) |
