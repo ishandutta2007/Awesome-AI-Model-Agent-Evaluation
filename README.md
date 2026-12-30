@@ -54,6 +54,7 @@ A comprehensive, curated directory of the best **open-source AI model & agent ev
 * **[Helicone](https://helicone.ai)** [![GitHub_Stars](https://img.shields.io/github/stars/Helicone/helicone?style=social&color=white)](https://github.com/Helicone/helicone/stargazers) — Open-source LLM observability gateway logging requests, latency, costs, and custom evaluation scores with minimal proxy integration.
 * **[LangWatch](https://langwatch.ai)** [![GitHub_Stars](https://img.shields.io/github/stars/langwatch/langwatch?style=social&color=white)](https://github.com/langwatch/langwatch/stargazers) — Open-source LLM Ops, agent monitoring, and evaluation platform with real-time guardrails, user analytics, and DSPy optimization.
 * **[OpenLIT](https://openlit.io)** [![GitHub_Stars](https://img.shields.io/github/stars/openlit/openlit?style=social&color=white)](https://github.com/openlit/openlit/stargazers) — OpenTelemetry-native LLM and AI agent observability stack capturing traces, token costs, GPU metrics, and hallucination/guardrail evaluations.
+* **[NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi)** [![GitHub stars](https://img.shields.io/github/stars/neomundi-io/n8n-nodes-neomundi?style=flat-square)](https://github.com/neomundi-io/n8n-nodes-neomundi/stargazers) — Records n8n mission steps and compares corresponding observations between runs.
 
 ---
 
